@@ -9,10 +9,15 @@ from fontTools.pens.ttGlyphPen import TTGlyphPen
 ROOT = Path(__file__).resolve().parents[1]
 FAMILY = 'LHandwriting'
 PS_NAME = 'LHandwriting-Regular'
-CHARACTERS = ascii_letters + digits
+BASE_CHARACTERS = ascii_letters + digits
+GERMAN_CHARACTERS = "äöüÄÖÜ.,;:!?-–—…„“‚‘’\"'()[]«»‹›"
+CHARACTERS = BASE_CHARACTERS + GERMAN_CHARACTERS
 
 source = json.loads((ROOT / 'source/glyphs.json').read_text(encoding='utf-8'))
-assert set(source) == set(CHARACTERS)
+german = json.loads((ROOT / 'source/german-glyphs.json').read_text(encoding='utf-8'))
+assert set(source) == set(BASE_CHARACTERS)
+assert set(german) == set(GERMAN_CHARACTERS)
+source.update(german)
 
 names = {character: f'uni{ord(character):04X}' for character in CHARACTERS}
 order = ['.notdef', 'space', *[names[character] for character in sorted(CHARACTERS)]]
@@ -52,14 +57,15 @@ fb.setupHorizontalHeader(ascent=900, descent=-435, lineGap=0)
 fb.setupNameTable({
     'familyName': FAMILY,
     'styleName': 'Regular',
-    'uniqueFontIdentifier': 'LHandwriting-Regular 1.0',
+    'uniqueFontIdentifier': 'LHandwriting-Regular 1.1',
     'fullName': FAMILY,
     'psName': PS_NAME,
-    'version': 'Version 1.000',
+    'version': 'Version 1.100',
 })
 fb.setupOS2(sTypoAscender=900, sTypoDescender=-435, sTypoLineGap=0, usWinAscent=900,
             usWinDescent=435, sCapHeight=640, sxHeight=420, fsSelection=0x40)
 fb.setupPost()
+fb.font['head'].fontRevision = 1.1
 fb.font['head'].created = fb.font['head'].modified = 3879187200
 fb.font.recalcTimestamp = False
 

@@ -9,11 +9,11 @@
 </head>
 <body>
   <main>
-    <div class="topline"><span>Schriftprobe / 01</span><span>Regular · 62 Zeichen</span></div>
+    <div class="topline"><span>Schriftprobe / 01</span><span>Regular · 94 Zeichen inkl. Leerzeichen</span></div>
     <header>
       <p class="label">Aus der handschriftlichen Zeichenvorlage</p>
       <h1 class="ink">LHandwriting</h1>
-      <p>Vektorisiert aus dem PDF. Die kleinen Unregelmäßigkeiten der Originalstriche bleiben erhalten.</p>
+      <p>Die Originalstriche aus der Vorlage bleiben erhalten. Umlaute und Satzzeichen ergänzen sie im selben Stil.</p>
     </header>
     <section class="grid" aria-label="Zeichensatz">
       <div class="strip">
@@ -28,11 +28,19 @@
         <h2 class="label">Ziffern</h2>
         <p class="ink">0 1 2 3 4 5 6 7 8 9</p>
       </div>
+      <div class="strip">
+        <h2 class="label">Deutsche Umlaute</h2>
+        <p class="ink">Ä Ö Ü ä ö ü</p>
+      </div>
+      <div class="strip">
+        <h2 class="label">Satzzeichen</h2>
+        <p class="ink">. , ; : ! ? - – — … „“ ‚‘ ’ " ' ( ) [ ] « » ‹ ›</p>
+      </div>
     </section>
     <section class="try">
       <label class="label" for="custom-text">Schreib etwas</label>
-      <textarea class="ink" id="custom-text" rows="2" spellcheck="false">Mit Stift auf Papier</textarea>
-      <p>Umlaute und Satzzeichen waren nicht in der Vorlage und nutzen die Ersatzschrift.</p>
+      <textarea class="ink" id="custom-text" rows="2" spellcheck="false">„Über den Wolken“, sagt Olli. „Hörst du’s auch?“</textarea>
+      <p>Nicht enthaltene Zeichen wie ß, € oder % kommen aus der Ersatzschrift.</p>
     </section>
   </main>
 </body>

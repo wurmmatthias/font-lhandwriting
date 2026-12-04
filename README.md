@@ -19,11 +19,11 @@ Den Ordner `dist/` gemeinsam mit der Website ausliefern und das Stylesheet einbi
 
 - **WOFF2**: Hauptformat für Websites.
 - **TTF**: Alternative für Programme und lokale Installation.
-- **Zeichensatz**: A–Z, a–z, 0–9 und Leerzeichen. Umlaute, ß, Akzente und Satzzeichen sind nicht Teil der Vorlage und kommen aus der gewählten Ersatzschrift.
+- **Zeichensatz**: A–Z, a–z, 0–9, Leerzeichen, ä ö ü Ä Ö Ü und 25 Satzzeichen. Das umfasst Punkt, Komma, Doppelpunkt, Semikolon, Frage- und Ausrufezeichen, drei Strichlängen, Auslassungspunkte, Anführungszeichen, Apostroph und Klammern. ß/ẞ, weitere Akzente und Symbole wie € oder % bleiben der Ersatzschrift überlassen.
 
 ## Neu bauen
 
-`source/glyphs.json` enthält die editierbaren Konturen und Zeichenbreiten in einem Raster von 1.000 Einheiten pro Em. Das Original-PDF ist nicht enthalten.
+`source/glyphs.json` enthält die editierbaren Konturen und Zeichenbreiten in einem Raster von 1.000 Einheiten pro Em. Die abgeleiteten Umlaute und gezeichneten Satzzeichen stehen separat in `source/german-glyphs.json`. Die Umlautpunkte stammen aus der i-Kontur; das kleine ü übernimmt die Form aus Tafelzauber. Das Original-PDF ist nicht enthalten.
 
 ```sh
 python -m pip install -r tools/requirements.txt
