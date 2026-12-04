@@ -7,8 +7,8 @@ from fontTools.fontBuilder import FontBuilder
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 
 ROOT = Path(__file__).resolve().parents[1]
-FAMILY = 'Schrift Handschrift'
-PS_NAME = 'SchriftHandschrift-Regular'
+FAMILY = 'LHandwriting'
+PS_NAME = 'LHandwriting-Regular'
 CHARACTERS = ascii_letters + digits
 
 source = json.loads((ROOT / 'source/glyphs.json').read_text(encoding='utf-8'))
@@ -52,7 +52,7 @@ fb.setupHorizontalHeader(ascent=900, descent=-435, lineGap=0)
 fb.setupNameTable({
     'familyName': FAMILY,
     'styleName': 'Regular',
-    'uniqueFontIdentifier': 'SchriftHandschrift-Regular 1.0',
+    'uniqueFontIdentifier': 'LHandwriting-Regular 1.0',
     'fullName': FAMILY,
     'psName': PS_NAME,
     'version': 'Version 1.000',
@@ -65,6 +65,6 @@ fb.font.recalcTimestamp = False
 
 output = ROOT / 'dist'
 output.mkdir(exist_ok=True)
-fb.font.save(output / 'schrift-handschrift.ttf')
+fb.font.save(output / 'lhandwriting.ttf')
 fb.font.flavor = 'woff2'
-fb.font.save(output / 'schrift-handschrift.woff2')
+fb.font.save(output / 'lhandwriting.woff2')

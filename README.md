@@ -1,4 +1,4 @@
-# Schrift Handschrift
+# LHandwriting
 
 Eine reguläre Webfont aus der handschriftlichen Zeichenvorlage. Die gezeichneten Vektorstriche wurden direkt aus dem PDF ausgewertet; die darin eingebetteten Systemschriften wurden nicht übernommen.
 
@@ -11,9 +11,9 @@ Eine reguläre Webfont aus der handschriftlichen Zeichenvorlage. Die gezeichnete
 Den Ordner `dist/` gemeinsam mit der Website ausliefern und das Stylesheet einbinden:
 
 ```html
-<link rel="stylesheet" href="/dist/schrift-handschrift.css">
+<link rel="stylesheet" href="/dist/lhandwriting.css">
 <style>
-  .handschrift { font-family: "Schrift Handschrift", system-ui, sans-serif; }
+  .handschrift { font-family: "LHandwriting", system-ui, sans-serif; }
 </style>
 ```
 

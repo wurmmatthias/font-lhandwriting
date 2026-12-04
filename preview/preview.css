@@ -17,7 +17,7 @@ main {
   border: 1px solid #d5cfbf;
   box-shadow: 0 14px 36px #27284314;
 }
-.ink { font-family: "Schrift Handschrift", cursive; color: var(--ink); font-weight: 400; }
+.ink { font-family: "LHandwriting", cursive; color: var(--ink); font-weight: 400; }
 .topline {
   display: flex; justify-content: space-between; gap: .75rem; flex-wrap: wrap;
   border-bottom: 1px solid var(--rule); padding-bottom: .9rem;
