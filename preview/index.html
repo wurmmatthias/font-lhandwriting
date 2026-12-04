@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Schrift Handschrift · Webfont-Vorschau</title>
+  <link rel="stylesheet" href="../dist/schrift-handschrift.css">
+  <link rel="stylesheet" href="preview.css">
+</head>
+<body>
+  <main>
+    <div class="topline"><span>Schriftprobe / 01</span><span>Regular · 62 Zeichen</span></div>
+    <header>
+      <p class="label">Aus der handschriftlichen Zeichenvorlage</p>
+      <h1 class="ink">Schrift Handschrift</h1>
+      <p>Vektorisiert aus dem PDF. Die kleinen Unregelmäßigkeiten der Originalstriche bleiben erhalten.</p>
+    </header>
+    <section class="grid" aria-label="Zeichensatz">
+      <div class="strip">
+        <h2 class="label">Großbuchstaben</h2>
+        <p class="ink">A B C D E F G H I J K L M N O P Q R S T U V W X Y Z</p>
+      </div>
+      <div class="strip">
+        <h2 class="label">Kleinbuchstaben</h2>
+        <p class="ink">a b c d e f g h i j k l m n o p q r s t u v w x y z</p>
+      </div>
+      <div class="strip">
+        <h2 class="label">Ziffern</h2>
+        <p class="ink">0 1 2 3 4 5 6 7 8 9</p>
+      </div>
+    </section>
+    <section class="try">
+      <label class="label" for="custom-text">Schreib etwas</label>
+      <textarea class="ink" id="custom-text" rows="2" spellcheck="false">Mit Stift auf Papier</textarea>
+      <p>Umlaute und Satzzeichen waren nicht in der Vorlage und nutzen die Ersatzschrift.</p>
+    </section>
+  </main>
+</body>
+</html>
